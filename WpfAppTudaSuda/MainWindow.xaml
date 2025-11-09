@@ -1,0 +1,20 @@
+﻿<Window x:Class="WpfAppTudaSuda.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:WpfAppTudaSuda"
+        mc:Ignorable="d"
+        Title="MainWindow" Height="450" Width="800">
+    <Grid>
+        <Button Name="ComputeSumButton" Click="ComputeSumButton_Click" Margin="530,255,40,110">Вычислить сумму</Button>
+        <ProgressBar Name="SumProgressBar" Margin="48,380,47,19" Maximum="100" />
+        <TextBlock Name="ResultTextBlock" Margin="235,50,300,220"/>
+
+        <Button Name="LoadDataButton" Click="LoadDataButton_Click" Margin="530,25,40,350">Загрузить данные</Button>
+        <TextBlock Name="DataTextBlock" Margin="30,50,600,200"/>
+
+        <Button Name="BlockingButton" Click="BlockingButton_Click" Margin="530,170,40,190">Запустить блокирующую операцию</Button>
+        <Button Name="ClearButton" Click="ClearButton_Click" Margin="530,95,40,275">Очистить</Button>
+    </Grid>
+</Window>
